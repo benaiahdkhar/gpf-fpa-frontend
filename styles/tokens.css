@@ -1,0 +1,33 @@
+/* Design tokens – carried over from the EGPF frontend so both apps feel like one product */
+:root {
+  --font: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --primary: #1e3a8a;
+  --primary-600: #1d4ed8;
+  --primary-50: #eff4ff;
+  --accent: #6366f1;
+  --ink: #0f172a;
+  --ink-2: #334155;
+  --muted: #64748b;
+  --line: #e2e8f0;
+  --line-2: #cbd5e1;
+  --bg: #f1f5f9;
+  --surface: #ffffff;
+  --sidebar-1: #0f172a;
+  --sidebar-2: #020617;
+
+  --ok: #15803d;      --ok-bg: #dcfce7;
+  --warn: #b45309;    --warn-bg: #fef3c7;
+  --crit: #b91c1c;    --crit-bg: #fee2e2;
+  --info: #1d4ed8;    --info-bg: #dbeafe;
+
+  /* stage colours – the same four everywhere (rail, badges, timeline) */
+  --st-deo: #64748b;
+  --st-table: #0ea5e9;
+  --st-aao: #8b5cf6;
+  --st-sao: #f59e0b;
+  --st-go: #16a34a;
+
+  --r-sm: 6px; --r-md: 10px; --r-lg: 14px;
+  --shadow: 0 1px 2px rgba(15, 23, 42, .06), 0 4px 14px rgba(15, 23, 42, .06);
+  --sidebar-w: 248px;
+}
